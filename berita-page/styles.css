@@ -296,6 +296,15 @@ body {
     overflow: hidden;
 }
 
+.badge-tag {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary-color);
+    background-color: var(--primary-light);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
 .news-card-footer {
     margin-top: auto;
     display: flex;
