@@ -57,9 +57,12 @@ body {
 }
 
 .logo-img {
-    width: 32px;          /* Sesuaikan lebar logo */
-    height: 32px;         /* Sesuaikan tinggi logo */
-    object-fit: contain;  /* Biar proporsi gambar logo tetep bagus/gak gepeng */
+    width: 32px;
+    /* Sesuaikan lebar logo */
+    height: 32px;
+    /* Sesuaikan tinggi logo */
+    object-fit: contain;
+    /* Biar proporsi gambar logo tetep bagus/gak gepeng */
 }
 
 .logo-text {
@@ -83,7 +86,7 @@ body {
     transition: color 0.2s ease;
 }
 
-.nav-link.active, 
+.nav-link.active,
 .nav-link:hover {
     color: var(--primary-color);
     font-weight: 700;
@@ -237,9 +240,12 @@ body {
 }
 
 .logo-img-footer {
-    width: 32px;          /* Sesuaikan lebar logo */
-    height: 32px;         /* Sesuaikan tinggi logo */
-    object-fit: contain;  /* Biar proporsi gambar logo tetep bagus/gak gepeng */
+    width: 32px;
+    /* Sesuaikan lebar logo */
+    height: 32px;
+    /* Sesuaikan tinggi logo */
+    object-fit: contain;
+    /* Biar proporsi gambar logo tetep bagus/gak gepeng */
 }
 
 .footer-desc {
@@ -264,7 +270,8 @@ body {
     justify-content: center;
     align-items: center;
     border: 1px solid var(--border-color);
-    border-radius: var(--radius-md); /* Bikin sudut tumpul halus */
+    border-radius: var(--radius-md);
+    /* Bikin sudut tumpul halus */
     color: var(--primary-color);
     background-color: var(--white);
     text-decoration: none;
@@ -276,7 +283,8 @@ body {
     background-color: var(--primary-color);
     color: var(--white);
     border-color: var(--primary-color);
-    transform: translateY(-2px); /* Efek naik dikit pas di-hover */
+    transform: translateY(-2px);
+    /* Efek naik dikit pas di-hover */
 }
 
 /* Navigation Links */

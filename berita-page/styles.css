@@ -57,9 +57,12 @@ body {
 }
 
 .logo-img {
-    width: 32px;          /* Sesuaikan lebar logo */
-    height: 32px;         /* Sesuaikan tinggi logo */
-    object-fit: contain;  /* Biar proporsi gambar logo tetep bagus/gak gepeng */
+    width: 32px;
+    /* Sesuaikan lebar logo */
+    height: 32px;
+    /* Sesuaikan tinggi logo */
+    object-fit: contain;
+    /* Biar proporsi gambar logo tetep bagus/gak gepeng */
 }
 
 .logo-text {
@@ -83,7 +86,7 @@ body {
     transition: color 0.2s ease;
 }
 
-.nav-link.active, 
+.nav-link.active,
 .nav-link:hover {
     color: var(--primary-color);
     font-weight: 700;
@@ -144,7 +147,8 @@ body {
     align-items: center;
     gap: 12px;
     width: 100%;
-    max-width: 596px;       /* Ukuran lebar pas di tengah */
+    max-width: 596px;
+    /* Ukuran lebar pas di tengah */
     margin: 8px auto 48px auto;
 }
 
@@ -165,7 +169,8 @@ body {
 
 .search-input {
     width: 100%;
-    padding: 16px 16px 16px 48px; /* Padding kiri lega buat tempat icon */
+    padding: 16px 16px 16px 48px;
+    /* Padding kiri lega buat tempat icon */
     background-color: var(--white);
     border: 1px solid var(--border-color);
     border-radius: 38px;
@@ -276,7 +281,7 @@ body {
     line-height: 1.2;
     color: var(--text-dark);
     margin-bottom: 8px;
-    
+
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
@@ -289,7 +294,7 @@ body {
     color: var(--text-muted);
     line-height: 1.4;
     margin-bottom: 8px;
-    
+
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
@@ -308,23 +313,28 @@ body {
 .news-card-footer {
     margin-top: auto;
     display: flex;
-    flex-direction: column;  /* 🔴 Susun ke bawah */
-    align-items: flex-start; /* Alur rata kiri */
+    flex-direction: column;
+    /* 🔴 Susun ke bawah */
+    align-items: flex-start;
+    /* Alur rata kiri */
     gap: 16px;
 }
 
 .news-cta {
-    width: 100%;             /* Biar lebarnya penuhi card */
+    width: 100%;
+    /* Biar lebarnya penuhi card */
     display: inline-flex;
-    justify-content: center; /* Teks & Icon di tengah */
+    justify-content: center;
+    /* Teks & Icon di tengah */
     align-items: center;
     gap: 8px;
-    
-    padding: 16px 16px;      /* Bikin tombol makin tebal/gede */
+
+    padding: 16px 16px;
+    /* Bikin tombol makin tebal/gede */
     background-color: var(--primary-color);
     color: var(--white);
     border-radius: 8px;
-    
+
     font-size: 16px;
     line-height: 1;
     font-weight: 700;
@@ -370,9 +380,12 @@ body {
 }
 
 .logo-img-footer {
-    width: 32px;          /* Sesuaikan lebar logo */
-    height: 32px;         /* Sesuaikan tinggi logo */
-    object-fit: contain;  /* Biar proporsi gambar logo tetep bagus/gak gepeng */
+    width: 32px;
+    /* Sesuaikan lebar logo */
+    height: 32px;
+    /* Sesuaikan tinggi logo */
+    object-fit: contain;
+    /* Biar proporsi gambar logo tetep bagus/gak gepeng */
 }
 
 .footer-desc {
@@ -397,7 +410,8 @@ body {
     justify-content: center;
     align-items: center;
     border: 1px solid var(--border-color);
-    border-radius: var(--radius-md); /* Bikin sudut tumpul halus */
+    border-radius: var(--radius-md);
+    /* Bikin sudut tumpul halus */
     color: var(--primary-color);
     background-color: var(--white);
     text-decoration: none;
@@ -409,7 +423,8 @@ body {
     background-color: var(--primary-color);
     color: var(--white);
     border-color: var(--primary-color);
-    transform: translateY(-2px); /* Efek naik dikit pas di-hover */
+    transform: translateY(-2px);
+    /* Efek naik dikit pas di-hover */
 }
 
 /* Navigation Links */

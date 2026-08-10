@@ -33,11 +33,9 @@ body {
     width: 100vw;
     height: 100vh;
     padding: 0;
-    background: linear-gradient(
-        #f5f5f5e6, 
-        #f5f5f5
-    ),
-    url('assets/img/fotosmkn4bogor.jpg');
+    background: linear-gradient(#f5f5f5e6,
+            #f5f5f5),
+        url('assets/img/fotosmkn4bogor.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -71,9 +69,12 @@ body {
 }
 
 .logo-img {
-    width: 24px;          /* Sesuaikan lebar logo */
-    height: 24px;         /* Sesuaikan tinggi logo */
-    object-fit: contain;  /* Biar proporsi gambar logo tetep bagus/gak gepeng */
+    width: 24px;
+    /* Sesuaikan lebar logo */
+    height: 24px;
+    /* Sesuaikan tinggi logo */
+    object-fit: contain;
+    /* Biar proporsi gambar logo tetep bagus/gak gepeng */
 }
 
 .logo-text {

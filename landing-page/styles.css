@@ -57,9 +57,12 @@ body {
 }
 
 .logo-img {
-    width: 32px;          /* Sesuaikan lebar logo */
-    height: 32px;         /* Sesuaikan tinggi logo */
-    object-fit: contain;  /* Biar proporsi gambar logo tetep bagus/gak gepeng */
+    width: 32px;
+    /* Sesuaikan lebar logo */
+    height: 32px;
+    /* Sesuaikan tinggi logo */
+    object-fit: contain;
+    /* Biar proporsi gambar logo tetep bagus/gak gepeng */
 }
 
 .logo-text {
@@ -83,7 +86,7 @@ body {
     transition: color 0.2s ease;
 }
 
-.nav-link.active, 
+.nav-link.active,
 .nav-link:hover {
     color: var(--primary-color);
     font-weight: 700;
@@ -120,11 +123,9 @@ body {
 .hero-section {
     position: relative;
     padding: 100px 0 60px 0;
-    background: linear-gradient(
-        #f5f5f5e6, 
-        #f5f5f5
-    ),
-    url('assets/img/fotosmkn4bogor.jpg');
+    background: linear-gradient(#f5f5f5e6,
+            #f5f5f5),
+        url('assets/img/fotosmkn4bogor.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -223,14 +224,17 @@ body {
 }
 
 .about-content {
-    max-width: 900px; /* Bikin teks rapi gak terlalu melebar ke samping */
+    max-width: 900px;
+    /* Bikin teks rapi gak terlalu melebar ke samping */
     margin-bottom: 40px;
 }
 
 .badge-subtitle {
-    display: inline-flex;        /* Biar teks & titik sejajar rapi secara vertikal */
+    display: inline-flex;
+    /* Biar teks & titik sejajar rapi secara vertikal */
     align-items: center;
-    gap: 8px;                   /* Jarak antara titik bulet dan teks */
+    gap: 8px;
+    /* Jarak antara titik bulet dan teks */
     font-size: 16px;
     font-weight: 700;
     color: var(--primary-color);
@@ -244,10 +248,13 @@ body {
 /* Bikin lingkaran kecil di sebelah kiri teks */
 .badge-subtitle::before {
     content: '';
-    width: 8px;                 /* Ukuran diameter titik */
+    width: 8px;
+    /* Ukuran diameter titik */
     height: 8px;
-    background-color: var(--primary-color); /* Warna buletan samain kayak teks */
-    border-radius: 50%;         /* Bikin bentuknya bulet sempurna */
+    background-color: var(--primary-color);
+    /* Warna buletan samain kayak teks */
+    border-radius: 50%;
+    /* Bikin bentuknya bulet sempurna */
     display: inline-block;
 }
 
@@ -366,7 +373,7 @@ body {
     line-height: 1.2;
     color: var(--text-dark);
     margin-bottom: 8px;
-    
+
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
@@ -379,7 +386,7 @@ body {
     color: var(--text-muted);
     line-height: 1.4;
     margin-bottom: 8px;
-    
+
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
@@ -390,8 +397,10 @@ body {
 .news-card-footer {
     margin-top: auto;
     display: flex;
-    flex-direction: column;  /* 🔴 Susun ke bawah */
-    align-items: flex-start; /* Alur rata kiri */
+    flex-direction: column;
+    /* 🔴 Susun ke bawah */
+    align-items: flex-start;
+    /* Alur rata kiri */
     gap: 16px;
 }
 
@@ -406,17 +415,20 @@ body {
 
 /* 🔴 CTA Tombol Gede Full Width */
 .news-cta {
-    width: 100%;             /* Biar lebarnya penuhi card */
+    width: 100%;
+    /* Biar lebarnya penuhi card */
     display: inline-flex;
-    justify-content: center; /* Teks & Icon di tengah */
+    justify-content: center;
+    /* Teks & Icon di tengah */
     align-items: center;
     gap: 8px;
-    
-    padding: 16px 16px;      /* Bikin tombol makin tebal/gede */
+
+    padding: 16px 16px;
+    /* Bikin tombol makin tebal/gede */
     background-color: var(--primary-color);
     color: var(--white);
     border-radius: 8px;
-    
+
     font-size: 16px;
     line-height: 1;
     font-weight: 700;
@@ -517,7 +529,7 @@ body {
     line-height: 1.2;
     color: var(--text-dark);
     margin-bottom: 8px;
-    
+
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
@@ -530,7 +542,7 @@ body {
     color: var(--text-muted);
     line-height: 1.4;
     margin-bottom: 8px;
-    
+
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
@@ -541,8 +553,10 @@ body {
 .gallery-card-footer {
     margin-top: auto;
     display: flex;
-    flex-direction: column;  /* 🔴 Susun ke bawah */
-    align-items: flex-start; /* Alur rata kiri */
+    flex-direction: column;
+    /* 🔴 Susun ke bawah */
+    align-items: flex-start;
+    /* Alur rata kiri */
     gap: 16px;
 }
 
@@ -557,17 +571,20 @@ body {
 
 /* 🔴 CTA Tombol Gede Full Width */
 .gallery-cta {
-    width: 100%;             /* Biar lebarnya penuhi card */
+    width: 100%;
+    /* Biar lebarnya penuhi card */
     display: inline-flex;
-    justify-content: center; /* Teks & Icon di tengah */
+    justify-content: center;
+    /* Teks & Icon di tengah */
     align-items: center;
     gap: 8px;
-    
-    padding: 16px 16px;      /* Bikin tombol makin tebal/gede */
+
+    padding: 16px 16px;
+    /* Bikin tombol makin tebal/gede */
     background-color: var(--primary-color);
     color: var(--white);
     border-radius: 8px;
-    
+
     font-size: 16px;
     line-height: 1;
     font-weight: 700;
@@ -705,9 +722,12 @@ body {
 }
 
 .logo-img-footer {
-    width: 32px;          /* Sesuaikan lebar logo */
-    height: 32px;         /* Sesuaikan tinggi logo */
-    object-fit: contain;  /* Biar proporsi gambar logo tetep bagus/gak gepeng */
+    width: 32px;
+    /* Sesuaikan lebar logo */
+    height: 32px;
+    /* Sesuaikan tinggi logo */
+    object-fit: contain;
+    /* Biar proporsi gambar logo tetep bagus/gak gepeng */
 }
 
 .footer-desc {
@@ -732,7 +752,8 @@ body {
     justify-content: center;
     align-items: center;
     border: 1px solid var(--border-color);
-    border-radius: var(--radius-md); /* Bikin sudut tumpul halus */
+    border-radius: var(--radius-md);
+    /* Bikin sudut tumpul halus */
     color: var(--primary-color);
     background-color: var(--white);
     text-decoration: none;
@@ -744,7 +765,8 @@ body {
     background-color: var(--primary-color);
     color: var(--white);
     border-color: var(--primary-color);
-    transform: translateY(-2px); /* Efek naik dikit pas di-hover */
+    transform: translateY(-2px);
+    /* Efek naik dikit pas di-hover */
 }
 
 /* Navigation Links */
