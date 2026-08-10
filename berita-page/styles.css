@@ -136,6 +136,77 @@ body {
     margin-top: 8px;
 }
 
+/* ==========================================
+   SEARCH BAR SECTION BERITA
+========================================== */
+.news-search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 596px;       /* Ukuran lebar pas di tengah */
+    margin: 8px auto 48px auto;
+}
+
+.search-input-wrapper {
+    position: relative;
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.search-icon {
+    position: absolute;
+    left: 20px;
+    font-size: 16px;
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+.search-input {
+    width: 100%;
+    padding: 16px 16px 16px 48px; /* Padding kiri lega buat tempat icon */
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 38px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--text-dark);
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.search-input::placeholder {
+    color: #94a3b8;
+}
+
+.search-input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(66, 116, 217, 0.15);
+}
+
+/* Tombol Cari */
+.btn-search {
+    padding: 16px 24px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 38px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-search:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-search:active {
+    transform: scale(0.98);
+}
+
 /* Grid 3 Kolom */
 .news-grid {
     display: grid;
